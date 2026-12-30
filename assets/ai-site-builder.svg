@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 170" role="img" aria-label="AI Site Builder: No-code editor that turns prompts into websites and microsites">
+<rect x=".5" y=".5" width="399" height="169" rx="14" fill="#0f0d1f" stroke="#352f63"/>
+<rect x="316" y="24" width="10" height="10" rx="2.5" fill="#1c1936"/><rect x="328" y="24" width="10" height="10" rx="2.5" fill="#1c1936"/><rect x="340" y="24" width="10" height="10" rx="2.5" fill="#ff7a8a"/><rect x="352" y="24" width="10" height="10" rx="2.5" fill="#1c1936"/><rect x="364" y="24" width="10" height="10" rx="2.5" fill="#1c1936"/>
+<rect x="316" y="36" width="10" height="10" rx="2.5" fill="#1c1936"/><rect x="328" y="36" width="10" height="10" rx="2.5" fill="#ff7a8a"/><rect x="340" y="36" width="10" height="10" rx="2.5" fill="#ff7a8a"/><rect x="352" y="36" width="10" height="10" rx="2.5" fill="#ff7a8a"/><rect x="364" y="36" width="10" height="10" rx="2.5" fill="#1c1936"/>
+<rect x="316" y="48" width="10" height="10" rx="2.5" fill="#ff7a8a"/><rect x="328" y="48" width="10" height="10" rx="2.5" fill="#ff7a8a"/><rect x="340" y="48" width="10" height="10" rx="2.5" fill="#ff7a8a"/><rect x="352" y="48" width="10" height="10" rx="2.5" fill="#ff7a8a"/><rect x="364" y="48" width="10" height="10" rx="2.5" fill="#ff7a8a"/>
+<rect x="316" y="60" width="10" height="10" rx="2.5" fill="#1c1936"/><rect x="328" y="60" width="10" height="10" rx="2.5" fill="#ff7a8a"/><rect x="340" y="60" width="10" height="10" rx="2.5" fill="#ff7a8a"/><rect x="352" y="60" width="10" height="10" rx="2.5" fill="#ff7a8a"/><rect x="364" y="60" width="10" height="10" rx="2.5" fill="#1c1936"/>
+<rect x="316" y="72" width="10" height="10" rx="2.5" fill="#1c1936"/><rect x="328" y="72" width="10" height="10" rx="2.5" fill="#1c1936"/><rect x="340" y="72" width="10" height="10" rx="2.5" fill="#ff7a8a"/><rect x="352" y="72" width="10" height="10" rx="2.5" fill="#1c1936"/><rect x="364" y="72" width="10" height="10" rx="2.5" fill="#1c1936"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="24" y="46" font-size="22" font-weight="700" fill="#fff">AI Site Builder</text>
+<text font-size="15" fill="#b9b4d6"><tspan x="24" y="90">No-code editor that turns prompts</tspan><tspan x="24" y="111">into websites and microsites</tspan></text>
+<text x="24" y="146" font-size="14" font-weight="600" fill="#ff7a8a">Live demo →</text>
+</g>
+</svg>
